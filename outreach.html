@@ -314,6 +314,48 @@
             border-color: #2d5f3f;
         }
 
+        .featured-story {
+            display: grid;
+            grid-template-columns: 3fr 2fr;
+            margin-bottom: 3rem;
+            border-top: 4px solid #2d5f3f;
+        }
+
+        .story-list {
+            padding: 2.5rem;
+            background: #fafafa;
+            border-left: 1px solid #e8f1eb;
+        }
+
+        .story-list h4 {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            font-size: 1.1rem;
+            color: #2d5f3f;
+            margin-bottom: 1rem;
+        }
+
+        .story-list ul {
+            list-style: none;
+        }
+
+        .story-list li {
+            margin-bottom: 0.8rem;
+            line-height: 1.5;
+            color: #4a4a4a;
+        }
+
+        .story-list a {
+            color: #2d5f3f;
+            font-weight: 600;
+            text-decoration: none;
+            border-bottom: 1px solid #5a9f6f;
+        }
+
+        .story-list a:hover {
+            color: #1f4430;
+            border-color: #2d5f3f;
+        }
+
         /* Publications Section */
         .publications {
             padding: 6rem 3rem;
@@ -410,6 +452,15 @@
 
             .projects-grid {
                 grid-template-columns: 1fr;
+            }
+
+            .featured-story {
+                grid-template-columns: 1fr;
+            }
+
+            .story-list {
+                border-left: none;
+                border-top: 1px solid #e8f1eb;
             }
 
             .videos-grid {
@@ -510,6 +561,25 @@
     <section class="featured-projects">
         <div class="featured-projects-content">
             <h2 class="section-title">Featured Projects</h2>
+            <div class="project-card featured-story">
+                <div class="project-content">
+                    <h3>Groundwater Risk Across Australia</h3>
+                    <p>Groundwater is easy to overlook because we can't see it, but cities, farms, and ecosystems across Australia depend on it. I created this interactive StoryMap and wrote the seven place-based stories linked within it to show what happens when that hidden supply comes under pressure.</p>
+                    <p>Each story combines maps, research, and policy to explore what is at stake in one place, from the sacred river red gums of Alice Springs to the cotton farms of Narrabri. Together, they show how extraction, land use, and a changing climate affect the people and ecosystems that rely on groundwater.</p>
+                    <a href="https://storymaps.arcgis.com/stories/54f764abe2ee452f9266e7ba032364bc" target="_blank" class="project-link">Explore the StoryMap →</a>
+                </div>
+                <div class="story-list">
+                    <h4>Read a story</h4>
+                    <ul>
+                        <li><a href="https://storymaps.arcgis.com/stories/3a42788c29d443308e59f02bb2a4d587" target="_blank">Alice Springs</a>: a desert town drawing down its deep aquifers</li>
+                        <li><a href="https://storymaps.arcgis.com/stories/9e6106f3888441bd828cd0259111a320" target="_blank">Perth</a>: a city using more groundwater than it can replace</li>
+                        <li><a href="https://storymaps.arcgis.com/stories/58ab1915f2094f9b99166f2b37652bae" target="_blank">Narrabri</a>: cotton, coal, and an overallocated aquifer</li>
+                        <li><a href="https://storymaps.arcgis.com/stories/54ebbe05fa944c2bafaf4bb9bcea60f2" target="_blank">Piccaninnie + Glenelg</a>: two rare wetlands sharing one aquifer</li>
+                        <li><a href="https://storymaps.arcgis.com/stories/7d71e19ecc984d8999f92a33238c024c" target="_blank">Toolibin Lake</a>: pumping to keep a freshwater lake from turning to salt</li>
+                    </ul>
+                </div>
+            </div>
+
             <div class="projects-grid">
                 <div class="project-card">
                     <div class="project-image">
